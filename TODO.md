@@ -1,0 +1,12 @@
+- [x] Add Match class with opponent, score, date fields
+- [x] Modify Member class: add List<Match> matches, addMatch method, displayMatchHistory method
+- [x] Update menu in main to include 7. Add Match Result, 8. View Match History, 9. Exit
+- [x] Implement addMatchResult() method
+- [x] Implement viewMatchHistory() method
+- [x] Add more sports
+- [x] Add result field to Match
+- [x] Update Match constructor and display
+- [x] Add getStats method to Member
+- [x] Update addMatchResult to input result
+- [x] Add View Player Stats menu option
+- [x] Implement viewPlayerStats method
